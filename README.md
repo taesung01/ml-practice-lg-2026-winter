@@ -4,6 +4,8 @@ This repository contains Python code for a selection of tables, figures and LAB 
 
 <IMG src='Images/ISL Cover 2.jpg' height=20% width=20%> <P>
 
+#### Project
+https://gitlab.com/machine-learning-course1/ml-project-lg-2026-winter
 
 #### References:
 James, G., Witten, D., Hastie, T., Tibshirani, R. (2013). <I>An Introduction to Statistical Learning with Applications in  R</I>,  Springer Science+Business Media, New York.
